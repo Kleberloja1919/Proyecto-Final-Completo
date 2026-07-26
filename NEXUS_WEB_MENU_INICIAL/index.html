@@ -1,0 +1,488 @@
+<!doctype html><html lang='es'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>N.E.X.U.S. v3.0</title><link rel='icon' href='assets/logo-nexus.png'><style>
+:root{--bg:#07101f;--p:#0e1a2f;--p2:#132441;--l:#24395d;--t:#f3f7ff;--m:#97a7c4;--a:#4e7cff;--c:#1ed4c5;--g:#36d39a;--y:#f0b84c;--r:#ef6b82}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 90% 10%,#4e7cff24,transparent 28%),radial-gradient(circle at 8% 90%,#1ed4c51a,transparent 28%),var(--bg);color:var(--t);font-family:Arial,sans-serif}button,input{font:inherit}.home{min-height:100vh;padding:28px;display:grid;place-items:center}.hero{width:min(1150px,100%);background:#0e1a2fee;border:1px solid var(--l);border-radius:26px;padding:32px;box-shadow:0 25px 60px #0007}.brand{display:flex;align-items:center;gap:16px}.brand img{width:82px;height:82px;object-fit:contain}.brand h1{margin:0;letter-spacing:3px}.brand p,.muted{color:var(--m)}.intro{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;margin:30px 0}.intro h2{font-size:40px;margin:0 0 10px}.summary,.card{background:var(--p);border:1px solid var(--l);border-radius:18px;padding:20px}.menu{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.menu button,.nav button{border:1px solid var(--l);background:var(--p2);color:var(--t);border-radius:14px;padding:18px;text-align:left;cursor:pointer}.menu button:hover,.nav button:hover,.nav button.on{border-color:var(--a);background:#172d50}.menu small{display:block;color:var(--m);margin-top:6px}.overlay{position:fixed;inset:0;background:#020817dd;display:grid;place-items:center;padding:20px;z-index:5}.modal{width:min(460px,100%);background:var(--p);border:1px solid var(--l);border-radius:20px;padding:24px}.field{margin:14px 0}.field label{display:block;color:var(--m);font-size:13px;margin-bottom:6px}.field input{width:100%;padding:12px;border:1px solid var(--l);border-radius:10px;background:#081325;color:#fff}.btn{border:0;padding:11px 15px;border-radius:10px;font-weight:700;cursor:pointer}.primary{background:linear-gradient(135deg,var(--a),var(--c));color:white}.danger{background:#ef6b821c;color:var(--r);border:1px solid #ef6b8244}.shell{min-height:100vh;display:flex}.side{position:fixed;inset:0 auto 0 0;width:270px;padding:20px 15px;background:#07101fee;border-right:1px solid var(--l)}.side .brand img{width:54px;height:54px}.side .brand h1{font-size:21px}.nav{margin-top:22px}.nav button{width:100%;padding:12px;margin:3px 0;background:transparent;color:var(--m)}.logout{position:absolute;left:15px;right:15px;bottom:18px}.main{margin-left:270px;width:calc(100% - 270px);padding:26px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.chip{display:flex;align-items:center;gap:10px;background:var(--p);border:1px solid var(--l);padding:8px 12px;border-radius:13px}.av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--a),var(--c));font-weight:800}.grid{display:grid;gap:16px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.value{font-size:31px;font-weight:800;margin:8px 0}.tag{display:inline-block;padding:6px 10px;border-radius:99px;font-size:12px;font-weight:700}.ok{background:#36d39a1c;color:var(--g)}.warn{background:#f0b84c1c;color:var(--y)}.bad{background:#ef6b821c;color:var(--r)}.progress{height:8px;background:#223452;border-radius:99px;overflow:hidden}.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--a),var(--c))}.table{overflow:auto}table{width:100%;border-collapse:collapse}th,td{padding:12px;border-bottom:1px solid var(--l);text-align:left}th{color:var(--m);font-size:12px}.rank{width:32px;height:32px;display:grid;place-items:center;border-radius:9px;background:#4e7cff22;font-weight:800}.tabs{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:15px}.tabs button{border:1px solid var(--l);background:var(--p2);color:var(--m);padding:9px 12px;border-radius:9px}.tabs button.on{color:white;border-color:var(--a)}.courses{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.note-row{display:grid;grid-template-columns:1.5fr .6fr .6fr auto;gap:10px;align-items:end;padding:12px;margin:10px 0;border:1px solid var(--l);border-radius:12px;background:#091426}.note-row input{width:100%;padding:9px;border-radius:8px;border:1px solid var(--l);background:#07101f;color:white}.notice{padding:14px;border-left:3px solid var(--c);background:#1ed4c50c;border-radius:9px;line-height:1.6}.bar{display:flex;gap:10px;align-items:center;margin:12px 0}.bar b{width:145px}.bar .progress{flex:1}.public-page{min-height:100vh;padding:24px}.public-wrap{max-width:1250px;margin:auto}.public-header{background:#0e1a2fee;border:1px solid var(--l);border-radius:20px;padding:18px 20px;margin-bottom:20px;position:sticky;top:14px;z-index:4;box-shadow:0 14px 35px #0005}.public-top{display:flex;justify-content:space-between;align-items:center;gap:18px}.public-top .brand img{width:58px;height:58px}.public-top .brand h1{font-size:22px}.public-menu{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.public-menu button{border:1px solid var(--l);background:var(--p2);color:var(--m);padding:10px 13px;border-radius:10px;cursor:pointer}.public-menu button:hover,.public-menu button.on{color:#fff;border-color:var(--a);background:#172d50}.public-content{padding-bottom:28px}.home-btn{background:linear-gradient(135deg,var(--a),var(--c))!important;color:#fff!important;border:0!important}
+@media(max-width:1000px){.menu{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(2,1fr)}}@media(max-width:720px){.intro,.g2,.g3,.g4,.courses{grid-template-columns:1fr}.menu{grid-template-columns:1fr}.shell{display:block}.side{position:static;width:100%}.logout{position:static;margin-top:12px;width:100%}.main{margin:0;width:100%;padding:17px}.top{align-items:flex-start;flex-direction:column;gap:12px}.note-row{grid-template-columns:1fr}.intro h2{font-size:31px}}
+
+/* MENÚ PRINCIPAL TIPO PORTAL */
+.portal-home{min-height:100vh;background:linear-gradient(180deg,#030b16 0%,#07101f 100%)}
+.portal-nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 28px;border-bottom:1px solid var(--l);background:#030a14f2;position:sticky;top:0;z-index:10}
+.portal-brand{display:flex;align-items:center;gap:13px}
+.portal-brand img{width:52px;height:52px;object-fit:contain;border-radius:10px}
+.portal-brand h1{font-size:17px;letter-spacing:2px;margin:0}
+.portal-brand p{margin:5px 0 0;color:var(--m);font-size:13px;font-weight:700}
+.portal-nav-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.portal-nav-btn{border:1px solid #225175;background:#0a1727;color:#f3f7ff;padding:10px 16px;border-radius:12px;cursor:pointer}
+.portal-nav-btn:hover{border-color:#28c9ff;background:#0d2238}
+.portal-main{max-width:1250px;margin:0 auto;padding:38px 28px 60px}
+.portal-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:26px;align-items:stretch}
+.portal-copy,.portal-logo-card{background:#0c1a2de8;border:1px solid #1e4563;border-radius:20px;box-shadow:0 18px 45px #0004}
+.portal-copy{padding:42px 38px;display:flex;flex-direction:column;justify-content:center;min-height:395px}
+.portal-kicker{color:#20d8ff;font-weight:800;font-size:12px;letter-spacing:3px;line-height:1.5}
+.portal-copy h2{font-size:58px;line-height:1.02;margin:20px 0 16px;letter-spacing:-2px}
+.portal-copy>p{font-size:16px;line-height:1.7;color:#8fb8df;max-width:620px;margin:0 0 24px}
+.portal-actions{display:flex;gap:10px;flex-wrap:wrap}
+.portal-primary{border:0;background:linear-gradient(135deg,#0fc4ef,#27d7f6);color:#00101c;font-weight:800;padding:13px 17px;border-radius:12px;cursor:pointer}
+.portal-secondary{border:1px solid #236186;background:#0b1a2b;color:#fff;padding:12px 16px;border-radius:12px;cursor:pointer}
+.portal-primary:hover,.portal-secondary:hover{transform:translateY(-2px)}
+.portal-logo-card{padding:26px;display:grid;place-items:center;min-height:395px}
+.portal-logo-card img{width:min(100%,500px);max-height:500px;object-fit:contain;background:#000}
+.portal-menu-title{margin:32px 0 14px}
+.portal-menu-title h3{margin:0 0 6px;font-size:22px}
+.portal-menu-title p{margin:0;color:var(--m)}
+.portal-options{display:grid;grid-template-columns:repeat(5,1fr);gap:13px}
+.portal-option{border:1px solid var(--l);background:#0d1a2e;color:#fff;border-radius:15px;padding:18px;text-align:left;cursor:pointer;min-height:118px;transition:.2s}
+.portal-option:hover{transform:translateY(-3px);border-color:#20cfff;background:#112743}
+.portal-option strong{display:block;font-size:15px;margin-bottom:8px}
+.portal-option span{color:var(--m);font-size:12px;line-height:1.5}
+@media(max-width:1050px){.portal-options{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:820px){.portal-hero{grid-template-columns:1fr}.portal-copy h2{font-size:44px}.portal-nav{align-items:flex-start;flex-direction:column}.portal-nav-actions{width:100%}}
+@media(max-width:560px){.portal-main{padding:22px 16px 40px}.portal-copy{padding:28px 22px}.portal-copy h2{font-size:36px}.portal-options{grid-template-columns:1fr}.portal-nav-btn{flex:1}}
+
+</style>
+
+
+<style id="backbtn-integrado">
+.seccion-volver{
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px solid var(--linea, #24395d);
+}
+.btn-volver{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    border-radius: 11px;
+    border: 1px solid #ef6b8244;
+    background: #ef6b821c;
+    color: var(--rojo, #ef6b82);
+    font-weight: 700;
+    cursor: pointer;
+}
+.btn-volver:hover{
+    background: #ef6b8233;
+}
+</style>
+
+
+<style id="particles-style">
+#nexus-particles{
+    position:fixed;
+    inset:0;
+    width:100%;
+    height:100%;
+    z-index:0;
+    pointer-events:none;
+    opacity:.72;
+}
+body{
+    position:relative;
+    overflow-x:hidden;
+}
+body > *:not(#nexus-particles){
+    position:relative;
+    z-index:1;
+}
+.overlay{
+    z-index:10000 !important;
+}
+@media (max-width:700px){
+    #nexus-particles{opacity:.52}
+}
+@media (prefers-reduced-motion: reduce){
+    #nexus-particles{display:none}
+}
+</style>
+
+
+<style id="menu-icons-particles-fix">
+/* Permite ver las partículas también en la pantalla principal */
+.portal-home{
+    background:
+        radial-gradient(circle at 78% 14%, rgba(17, 121, 205, .14), transparent 30%),
+        radial-gradient(circle at 14% 82%, rgba(0, 222, 255, .08), transparent 28%),
+        linear-gradient(180deg, rgba(3, 11, 22, .76), rgba(7, 16, 31, .80)) !important;
+    position: relative;
+}
+#nexus-particles{
+    opacity: .96 !important;
+    mix-blend-mode: screen;
+}
+.portal-main,
+.portal-nav{
+    position: relative;
+    z-index: 2;
+}
+.portal-copy,
+.portal-logo-card{
+    background: rgba(12, 26, 45, .84) !important;
+    backdrop-filter: blur(5px);
+}
+
+/* Tarjetas del menú principal con iconos */
+.portal-options{
+    align-items: stretch;
+}
+.portal-option{
+    min-height: 190px !important;
+    padding: 24px 18px !important;
+    text-align: center !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    background:
+        linear-gradient(150deg, rgba(17, 39, 67, .94), rgba(8, 23, 42, .90)) !important;
+    border: 1px solid rgba(64, 132, 186, .48) !important;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, .23);
+    overflow: hidden;
+    position: relative;
+}
+.portal-option::after{
+    content: "";
+    position: absolute;
+    inset: auto -45px -65px auto;
+    width: 135px;
+    height: 135px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(43, 186, 255, .11), transparent 68%);
+    pointer-events: none;
+}
+.portal-option:hover{
+    transform: translateY(-6px) !important;
+    border-color: rgba(43, 207, 255, .95) !important;
+    box-shadow: 0 20px 44px rgba(0, 145, 255, .18);
+}
+.portal-option strong{
+    font-size: 16px !important;
+    margin: 0 !important;
+    position: relative;
+    z-index: 1;
+}
+.portal-option .portal-desc{
+    color: #9bbce0 !important;
+    font-size: 12px !important;
+    line-height: 1.55 !important;
+    max-width: 185px;
+    position: relative;
+    z-index: 1;
+}
+.portal-icon{
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    margin-bottom: 4px;
+    position: relative;
+    z-index: 1;
+}
+.portal-icon svg{
+    width: 35px;
+    height: 35px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.opcion-login .portal-icon{
+    color: #2cbcff;
+    background: rgba(44, 188, 255, .13);
+    box-shadow: 0 0 25px rgba(44, 188, 255, .12);
+}
+.opcion-honor .portal-icon{
+    color: #ffbe31;
+    background: rgba(255, 190, 49, .13);
+    box-shadow: 0 0 25px rgba(255, 190, 49, .10);
+}
+.opcion-cursos .portal-icon{
+    color: #46db78;
+    background: rgba(70, 219, 120, .13);
+    box-shadow: 0 0 25px rgba(70, 219, 120, .10);
+}
+.opcion-institucional .portal-icon{
+    color: #b46cff;
+    background: rgba(180, 108, 255, .13);
+    box-shadow: 0 0 25px rgba(180, 108, 255, .10);
+}
+.opcion-avanzado .portal-icon{
+    color: #f066ae;
+    background: rgba(240, 102, 174, .13);
+    box-shadow: 0 0 25px rgba(240, 102, 174, .10);
+}
+
+@media(max-width:1050px){
+    .portal-option{min-height:175px !important}
+}
+</style>
+
+</head><body>
+<canvas id="nexus-particles" aria-hidden="true"></canvas>
+<div id='app'></div><script>
+const profesores=[{nombre:'Richard Sucuy',usuario:'rsucuy',clave:'RS2026',materia:'Logica Matematica'},{nombre:'Carlos Vargas',usuario:'cvargas',clave:'CV2026',materia:'Tecnicas de Programacion'},{nombre:'Elmer Gallardo',usuario:'egallardo',clave:'EG2026',materia:'Lenguaje y Comunicacion'}];
+const nombres=['Juan Perez','Maria Gomez','Carlos Ruiz','Ana Torres','Luis Herrera','Sofia Castro','Diego Morales','Valeria Rios','Andres Vega','Camila Ortiz','Jorge Mena','Paula Diaz','Kevin Luna','Daniela Cruz','Miguel Leon','Fernanda Silva','Jose Paredes','Andrea Reyes','Bryan Flores','Natalia Vera','David Salazar','Gabriela Mora','Cristian Naranjo','Isabella Cueva','Steven Jimenez','Melissa Romero','Alex Mendoza','Vanessa Rojas','Fernando Arias','Lucia Cabrera'];
+const usuarios=['juan01','maria02','carlos03','ana04','luis05','sofia06','diego07','vale08','andres09','camila10','jorge11','paula12','kevin13','dani14','miguel15','fer16','jose17','andrea18','bryan19','nata20','david21','gaby22','cris23','isa24','steven25','meli26','alex27','vane28','fer29','lucia30'];
+const claves=['JP001','MG002','CR003','AT004','LH005','SC006','DM007','VR008','AV009','CO010','JM011','PD012','KL013','DC014','ML015','FS016','JP017','AR018','BF019','NV020','DS021','GM022','CN023','IC024','SJ025','MR026','AM027','VR028','FA029','LC030'];
+const notas=[[10,10,9,10,10,9],[9,10,10,9,9,10],[8,8,7,8,8,7],[7,8,8,7,7,8],[8,7,8,8,7,7],[5,8,6,9,7,8],[6,9,5,8,6,9],[5,6,8,7,6,5],[6,5,6,5,8,6],[4,6,7,6,5,6],[9,9,10,9,9,10],[7,7,8,7,8,7],[5,5,6,5,6,5],[3,4,5,3,4,5],[8,9,7,8,8,9],[6,7,7,8,6,7],[4,5,5,4,6,5],[9,10,9,10,10,9],[7,6,7,7,8,7],[5,6,6,5,5,6],[10,9,10,10,9,10],[8,8,7,8,8,7],[6,5,6,5,7,6],[4,3,5,4,5,4],[9,9,8,9,10,9],[7,8,7,7,8,8],[5,7,6,7,5,6],[8,9,9,8,8,9],[6,6,5,6,7,6],[3,4,4,3,5,4]];
+let estudiantes=nombres.map((nombre,i)=>({id:i,nombre,usuario:usuarios[i],clave:claves[i],curso:i<10?'A':i<20?'B':'C',lm1:notas[i][0],lm2:notas[i][1],tp1:notas[i][2],tp2:notas[i][3],lc1:notas[i][4],lc2:notas[i][5]}));
+let sesion=null,tipo=null;const app=document.getElementById('app');
+function rec(e){e.lm=(e.lm1+e.lm2)/2;e.tp=(e.tp1+e.tp2)/2;e.lc=(e.lc1+e.lc2)/2;e.prom=e.lm*.4+e.tp*.4+e.lc*.2;e.riesgo=[e.lm,e.tp,e.lc].filter(n=>n<7).length;e.aprob=((3-e.riesgo)/3)*100;e.nivel=e.riesgo===0?'BAJO':e.riesgo===1?'MEDIO':'ALTO';e.estado=e.prom>=9?'EXCELENTE':e.prom>=7?'APROBADO':e.prom>=5?'RIESGO':'CRITICO';e.tut=e.riesgo>=2;e.rec=e.prom>=9&&e.riesgo===0;e.alto=e.prom>=9}function recAll(){estudiantes.forEach(rec)}recAll();
+const f=n=>Number(n).toFixed(2),tag=e=>e==='EXCELENTE'||e==='APROBADO'||e==='BAJO'?'ok':e==='RIESGO'||e==='MEDIO'?'warn':'bad';
+const matNom=m=>m==='Logica Matematica'?'Lógica Matemática':m==='Tecnicas de Programacion'?'Técnicas de Programación':'Lenguaje y Comunicación';const nota=(e,m)=>m==='Logica Matematica'?e.lm:m==='Tecnicas de Programacion'?e.tp:e.lc;
+function home(){app.innerHTML=`<div class='portal-home'>
+<header class='portal-nav'>
+  <div class='portal-brand'>
+    <img src='assets/logo-nexus.png' alt='Logo N.E.X.U.S.'>
+    <div><h1>N.E.X.U.S.</h1><p>Campus Inteligente</p></div>
+  </div>
+</header>
+
+<main class='portal-main'>
+  <section class='portal-hero'>
+    <div class='portal-copy'>
+      <div class='portal-kicker'>NÚCLEO ESTRATÉGICO PARA LA EXPERIENCIA UNIVERSITARIA SMART</div>
+      <h2>N.E.X.U.S.</h2>
+      <p>Plataforma de análisis académico para detectar riesgos, generar recomendaciones y apoyar la toma de decisiones educativas.</p>
+      <div class='portal-actions'>
+        <button class='portal-primary' onclick='loginModal()'>Iniciar Sesión</button>
+        <button class='portal-secondary' onclick="publica('avanzado')">Ranking General</button>
+      </div>
+    </div>
+    <div class='portal-logo-card'>
+      <img src='assets/logo-nexus.png' alt='N.E.X.U.S. Campus Inteligente'>
+    </div>
+  </section>
+
+  <div class='portal-menu-title'>
+    <h3>Menú principal</h3>
+    <p>Accede a todas las opciones originales de N.E.X.U.S.</p>
+  </div>
+
+  <section class='portal-options'>
+    <button class='portal-option opcion-login' onclick='loginModal()'>
+      <span class='portal-icon'>
+        <svg viewBox='0 0 24 24' aria-hidden='true'>
+          <circle cx='12' cy='8' r='4'></circle>
+          <path d='M4 21a8 8 0 0 1 16 0'></path>
+        </svg>
+      </span>
+      <strong>Iniciar Sesión</strong>
+      <span class='portal-desc'>Acceso de estudiantes y profesores.</span>
+    </button>
+
+    <button class='portal-option opcion-honor' onclick="publica('honor')">
+      <span class='portal-icon'>
+        <svg viewBox='0 0 24 24' aria-hidden='true'>
+          <path d='M8 4h8v4a4 4 0 0 1-8 0V4Z'></path>
+          <path d='M8 6H4v1a5 5 0 0 0 5 5'></path>
+          <path d='M16 6h4v1a5 5 0 0 1-5 5'></path>
+          <path d='M12 12v5'></path>
+          <path d='M8 21h8'></path>
+          <path d='M9 17h6v4H9z'></path>
+        </svg>
+      </span>
+      <strong>Cuadro de Honor</strong>
+      <span class='portal-desc'>Mejores promedios ordenados de mayor a menor.</span>
+    </button>
+
+    <button class='portal-option opcion-cursos' onclick="publica('cursos')">
+      <span class='portal-icon'>
+        <svg viewBox='0 0 24 24' aria-hidden='true'>
+          <circle cx='9' cy='8' r='3'></circle>
+          <circle cx='17' cy='9' r='2.5'></circle>
+          <path d='M3 20a6 6 0 0 1 12 0'></path>
+          <path d='M14 20a5 5 0 0 1 8 0'></path>
+        </svg>
+      </span>
+      <strong>Estudiantes por Curso</strong>
+      <span class='portal-desc'>Consulta los paralelos A, B y C.</span>
+    </button>
+
+    <button class='portal-option opcion-institucional' onclick="publica('institucional')">
+      <span class='portal-icon'>
+        <svg viewBox='0 0 24 24' aria-hidden='true'>
+          <path d='M3 10 12 4l9 6'></path>
+          <path d='M5 10v8'></path>
+          <path d='M9 10v8'></path>
+          <path d='M15 10v8'></path>
+          <path d='M19 10v8'></path>
+          <path d='M3 20h18'></path>
+        </svg>
+      </span>
+      <strong>Análisis Institucional</strong>
+      <span class='portal-desc'>Indicadores generales y distribución del riesgo.</span>
+    </button>
+
+    <button class='portal-option opcion-avanzado' onclick="publica('avanzado')">
+      <span class='portal-icon'>
+        <svg viewBox='0 0 24 24' aria-hidden='true'>
+          <path d='M4 19V9'></path>
+          <path d='M10 19V5'></path>
+          <path d='M16 19v-7'></path>
+          <path d='M3 21h18'></path>
+          <path d='m4 8 5-4 5 5 6-6'></path>
+        </svg>
+      </span>
+      <strong>Análisis Avanzado</strong>
+      <span class='portal-desc'>Ranking, tutorías, reconocimiento y conjuntos.</span>
+    </button>
+  </section>
+</main>
+</div>`}function op(t,s,a){return `<button onclick="${a}"><b>${t}</b><small>${s}</small></button>`}
+function loginModal(){app.insertAdjacentHTML('beforeend',`<div class='overlay' id='log'><div class='modal'><h2>Iniciar sesión</h2><div class='field'><label>Usuario</label><input id='u'></div><div class='field'><label>Clave</label><input id='c' type='password'></div><button class='btn primary' style='width:100%' onclick='doLogin()'>Ingresar</button><p id='err' style='color:var(--r)'></p><div class='notice'><b>Pruebas:</b><br>juan01 / JP001<br>rsucuy / RS2026</div><br><button class='btn danger' onclick="document.getElementById('log').remove()">Cancelar</button></div></div>`)}function doLogin(){let u=document.getElementById('u').value.trim(),c=document.getElementById('c').value.trim(),e=estudiantes.find(x=>x.usuario===u&&x.clave===c),p=profesores.find(x=>x.usuario===u&&x.clave===c);if(e){sesion=e;tipo='estudiante';panelE('inicio')}else if(p){sesion=p;tipo='profesor';panelP('inicio')}else document.getElementById('err').textContent='Usuario o clave incorrectos.'}
+function shell(title,sub,nav,content,back=false){app.innerHTML=`<div class='shell'><aside class='side'><div class='brand'><img src='assets/logo-nexus.png'><div><h1>N.E.X.U.S.</h1><p>Campus Inteligente</p></div></div><div class='nav'>${nav}</div><button class='btn danger logout' onclick='${back?'home()':'logout()'}'>${back?'Volver al menú principal':'Cerrar Sesión'}</button></aside><main class='main'><div class='top'><div><h2>${title}</h2><p class='muted'>${sub}</p></div><div class='chip'><div class='av'>${sesion?sesion.nombre[0]:'N'}</div><div><b>${sesion?sesion.nombre:'Visitante'}</b><div class='muted'>${tipo==='profesor'?'Profesor':tipo==='estudiante'?'Estudiante':'Consulta pública'}</div></div></div></div>${content}</main></div>`}
+function card(t,v,cl=''){return `<div class='card'><span class='muted'>${t}</span><div class='value'>${v}</div>${cl?`<span class='tag ${cl}'>${v}</span>`:''}</div>`}function mcard(t,v){return `<div class='card'><span class='muted'>${t}</span><div class='value'>${f(v)}</div><div class='progress'><span style='width:${v*10}%'></span></div></div>`}
+function navE(s){return [['inicio','Inicio'],['rend','Rendimiento'],['diag','Diagnóstico'],['rec','Recomendaciones']].map(x=>`<button class='${s===x[0]?'on':''}' onclick="panelE('${x[0]}')">${x[1]}</button>`).join('')}function panelE(s){let e=sesion,c='';if(s==='inicio')c=`<div class='grid g4'>${card('Promedio',f(e.prom))}${card('Estado',e.estado,tag(e.estado))}${card('Índice de riesgo',e.riesgo)}${card('Curso',e.curso)}</div><br><div class='grid g3'>${mcard('Lógica Matemática',e.lm)}${mcard('Técnicas de Programación',e.tp)}${mcard('Lenguaje y Comunicación',e.lc)}</div>`;if(s==='rend')c=`<div class='card'><h3>Rendimiento académico</h3><div class='grid g3'>${mcard('Lógica Matemática',e.lm)}${mcard('Técnicas de Programación',e.tp)}${mcard('Lenguaje y Comunicación',e.lc)}</div><br><div class='notice'>Promedio ponderado: <b>${f(e.prom)}</b> · Aprobación: <b>${f(e.aprob)}%</b></div></div>`;if(s==='diag'){let m=e.riesgo===0?'Rendimiento estable en todas las materias.':e.riesgo===1?'Una materia requiere seguimiento.':'Se recomienda intervención académica y tutorías.';c=`<div class='grid g3'>${card('Estado',e.estado,tag(e.estado))}${card('Nivel de riesgo',e.nivel,tag(e.nivel))}${card('Materias en riesgo',e.riesgo)}</div><br><div class='card'><h3>Diagnóstico N.E.X.U.S.</h3><div class='notice'>${m}</div></div>`}if(s==='rec'){let m=e.prom>=9?'Mantén tu excelente nivel y participa en actividades de excelencia.':e.tut?'Asiste a tutorías y refuerza las materias con promedio menor a 7.':'Continúa fortaleciendo tus áreas de mejora.';c=`<div class='card'><h3>Recomendación personalizada</h3><div class='notice'>${m}</div></div>`}shell('Panel del estudiante',`Curso ${e.curso}`,navE(s),c)}
+function navP(s){return [['inicio','Inicio'],['est','Estudiantes por paralelo'],['ind','Indicadores'],['riesgo','Estudiantes en riesgo'],['ranking','Ranking de la materia'],['honor','Cuadro de honor'],['notas','Cambiar notas']].map(x=>`<button class='${s===x[0]?'on':''}' onclick="panelP('${x[0]}')">${x[1]}</button>`).join('')}function tabla(lista,m,t){return `<div class='card'><h3>${t}</h3><div class='table'><table><thead><tr><th>#</th><th>Estudiante</th><th>Curso</th><th>Nota</th><th>Estado</th></tr></thead><tbody>${lista.map((e,i)=>{let n=nota(e,m),es=n>=9?'EXCELENTE':n>=7?'APROBADO':n>=5?'RIESGO':'CRITICO';return `<tr><td><div class='rank'>${i+1}</div></td><td>${e.nombre}</td><td>${e.curso}</td><td><b>${f(n)}</b></td><td><span class='tag ${tag(es)}'>${es}</span></td></tr>`}).join('')}</tbody></table></div></div>`}
+function panelP(s){let p=sesion,l=[...estudiantes].sort((a,b)=>nota(b,p.materia)-nota(a,p.materia)),c='';if(s==='inicio'){let pm=l.reduce((a,e)=>a+nota(e,p.materia),0)/30;c=`<div class='grid g4'>${card('Promedio de materia',f(pm))}${card('Aprobados',l.filter(e=>nota(e,p.materia)>=7).length)}${card('En riesgo',l.filter(e=>nota(e,p.materia)<7&&nota(e,p.materia)>=5).length)}${card('Críticos',l.filter(e=>nota(e,p.materia)<5).length)}</div><br><div class='card'><h3>Recomendación</h3><div class='notice'>Prioriza a estudiantes con nota menor a 7 y organiza dos sesiones semanales de refuerzo.</div></div>`}if(s==='est'||s==='ranking')c=tabla(l,p.materia,s==='ranking'?'Ranking de '+matNom(p.materia):'Estudiantes por paralelo');if(s==='riesgo')c=tabla(l.filter(e=>nota(e,p.materia)<7),p.materia,'Estudiantes en riesgo');if(s==='honor')c=tabla(l.filter(e=>nota(e,p.materia)>=9),p.materia,'Cuadro de honor de '+matNom(p.materia));if(s==='ind')c=`<div class='grid g3'>${['A','B','C'].map(x=>{let q=estudiantes.filter(e=>e.curso===x);return `<div class='card'><h3>Paralelo ${x}</h3><p>Aprobados: <b>${q.filter(e=>nota(e,p.materia)>=7).length}</b></p><p>En riesgo: <b>${q.filter(e=>nota(e,p.materia)<7&&nota(e,p.materia)>=5).length}</b></p><p>Críticos: <b>${q.filter(e=>nota(e,p.materia)<5).length}</b></p></div>`}).join('')}</div>`;if(s==='notas')c=`<div id='editor'>${editor('A')}</div>`;shell('Panel del profesor',matNom(p.materia),navP(s),c)}
+function editor(curso){let p=sesion,q=estudiantes.filter(e=>e.curso===curso),keys=p.materia==='Logica Matematica'?['lm1','lm2']:p.materia==='Tecnicas de Programacion'?['tp1','tp2']:['lc1','lc2'];return `<div class='card'><h3>Cambiar notas · ${matNom(p.materia)}</h3><div class='tabs'>${['A','B','C'].map(x=>`<button class='${x===curso?'on':''}' onclick="document.getElementById('editor').innerHTML=editor('${x}')">Paralelo ${x}</button>`).join('')}</div>${q.map(e=>`<div class='note-row'><div><b>${e.nombre}</b><div class='muted'>Curso ${e.curso} · Promedio ${f(nota(e,p.materia))}</div></div><div><label>Nota 1</label><input id='n1-${e.id}' type='number' min='0' max='10' step='.1' value='${e[keys[0]]}'></div><div><label>Nota 2</label><input id='n2-${e.id}' type='number' min='0' max='10' step='.1' value='${e[keys[1]]}'></div><button class='btn primary' onclick="saveNote(${e.id},'${keys[0]}','${keys[1]}','${curso}')">Guardar</button></div>`).join('')}</div>`}function saveNote(id,a,b,c){let e=estudiantes[id],x=Number(document.getElementById('n1-'+id).value),y=Number(document.getElementById('n2-'+id).value);if(x<0||x>10||y<0||y>10||isNaN(x)||isNaN(y)){alert('Las notas deben estar entre 0 y 10.');return}e[a]=x;e[b]=y;rec(e);localStorage.setItem('nexusEstudiantes',JSON.stringify(estudiantes));alert('Notas actualizadas y análisis recalculado.');document.getElementById('editor').innerHTML=editor(c)}
+function logout(){if(tipo==='estudiante'){let m=sesion.prom>=9?'Excelente trabajo. Sigue manteniendo tu nivel.':sesion.prom>=7?'Vas por buen camino. Continúa mejorando.':sesion.prom>=5?'No te rindas. Con constancia puedes mejorar.':'Una nota no define tu capacidad. Busca apoyo y sigue adelante.';alert('Sesión cerrada.\n\n'+m)}else alert('Sesión cerrada correctamente.');sesion=null;tipo=null;home()}
+function generalTable(l,t){return `<div class='card'><h3>${t}</h3><div class='table'><table><thead><tr><th>#</th><th>Estudiante</th><th>Curso</th><th>Promedio</th><th>Estado</th></tr></thead><tbody>${l.map((e,i)=>`<tr><td><div class='rank'>${i+1}</div></td><td>${e.nombre}</td><td>${e.curso}</td><td><b>${f(e.prom)}</b></td><td><span class='tag ${tag(e.estado)}'>${e.estado}</span></td></tr>`).join('')}</tbody></table></div></div>`}
+function publica(v){sesion={nombre:'Visitante'};tipo='publico';let c='',t='';if(v==='honor'){t='Cuadro de honor';c=generalTable([...estudiantes].filter(e=>e.rec).sort((a,b)=>b.prom-a.prom),t)}if(v==='cursos'){t='Estudiantes por curso';c=`<div class='courses'>${['A','B','C'].map(x=>`<div class='card'><h3>Paralelo ${x}</h3>${estudiantes.filter(e=>e.curso===x).map(e=>`<p>${e.nombre}</p>`).join('')}</div>`).join('')}</div>`}if(v==='institucional'){t='Análisis institucional';c=institution()}if(v==='avanzado'){t='Análisis avanzado';c=advanced('ranking')}publicShell(v,t,c)}
+function publicShell(v,t,c){app.innerHTML=`<div class='public-page'><div class='public-wrap'><header class='public-header'><div class='public-top'><div class='brand'><img src='assets/logo-nexus.png'><div><h1>N.E.X.U.S. v3.0</h1><p>Campus Inteligente</p></div></div><button class='btn home-btn' onclick='home()'>Inicio</button></div><nav class='public-menu'><button onclick='loginModal()'>Iniciar sesión</button><button class='${v==='honor'?'on':''}' onclick="publica('honor')">Cuadro de honor</button><button class='${v==='cursos'?'on':''}' onclick="publica('cursos')">Estudiantes por curso</button><button class='${v==='institucional'?'on':''}' onclick="publica('institucional')">Análisis institucional</button><button class='${v==='avanzado'?'on':''}' onclick="publica('avanzado')">Análisis avanzado</button></nav></header><main class='public-content'><div class='top'><div><h2>${t}</h2><p class='muted'>Información general N.E.X.U.S.</p></div><div class='chip'><div class='av'>N</div><div><b>Visitante</b><div class='muted'>Consulta pública</div></div></div></div>${c}</main></div></div>`}
+function bar(n,v){return `<div class='bar'><b>${n}</b><div class='progress'><span style='width:${v/30*100}%'></span></div><span>${v}</span></div>`}function institution(){let pm=estudiantes.reduce((a,e)=>a+e.prom,0)/30,ap=estudiantes.filter(e=>e.prom>=7).length,rb=estudiantes.filter(e=>e.nivel==='BAJO').length,rm=estudiantes.filter(e=>e.nivel==='MEDIO').length,ra=estudiantes.filter(e=>e.nivel==='ALTO').length,reps=[['Lógica Matemática',estudiantes.filter(e=>e.lm<7).length],['Técnicas de Programación',estudiantes.filter(e=>e.tp<7).length],['Lenguaje y Comunicación',estudiantes.filter(e=>e.lc<7).length]],crit=[...reps].sort((a,b)=>b[1]-a[1])[0];return `<div class='grid g4'>${card('Promedio institucional',f(pm))}${card('Aprobación',f(ap*100/30)+'%')}${card('Tutorías',estudiantes.filter(e=>e.tut).length)}${card('Reconocimientos',estudiantes.filter(e=>e.rec).length)}</div><br><div class='grid g2'><div class='card'><h3>Distribución del riesgo</h3>${bar('Bajo',rb)}${bar('Medio',rm)}${bar('Alto',ra)}</div><div class='card'><h3>Reprobación por materia</h3>${reps.map(x=>bar(x[0],x[1])).join('')}<div class='notice'>Mayor reprobación: <b>${crit[0]}</b></div></div></div>`}
+function advanced(v){let tabs=[['ranking','Ranking'],['alto','Alto rendimiento'],['riesgo','En riesgo'],['tut','Tutorías'],['rec','Reconocimiento'],['conj','Conjuntos']],l=[...estudiantes],c='';if(v==='ranking')c=generalTable(l.sort((a,b)=>b.prom-a.prom),'Ranking académico');if(v==='alto')c=generalTable(l.filter(e=>e.alto).sort((a,b)=>b.prom-a.prom),'Alto rendimiento');if(v==='riesgo')c=generalTable(l.filter(e=>e.riesgo>=1).sort((a,b)=>a.prom-b.prom),'Estudiantes en riesgo');if(v==='tut')c=generalTable(l.filter(e=>e.tut).sort((a,b)=>a.prom-b.prom),'Estudiantes con tutorías');if(v==='rec')c=generalTable(l.filter(e=>e.rec).sort((a,b)=>b.prom-a.prom),'Reconocimiento');if(v==='conj'){let u=l.filter(e=>e.alto||e.rec),i=l.filter(e=>e.riesgo>=1&&e.tut),d=l.filter(e=>e.riesgo>=1&&!e.tut);c=`<div class='grid g3'><div class='card'><h3>Reconocimiento con Excelencia</h3>${u.map(e=>`<p>${e.nombre}</p>`).join('')}</div><div class='card'><h3>Riesgo con Tutorías</h3>${i.map(e=>`<p>${e.nombre}</p>`).join('')}</div><div class='card'><h3>Riesgo sin Tutorías</h3>${d.map(e=>`<p>${e.nombre}</p>`).join('')}</div></div>`}return `<div id='adv'><div class='tabs'>${tabs.map(x=>`<button class='${v===x[0]?'on':''}' onclick="document.getElementById('adv').innerHTML=advanced('${x[0]}')">${x[1]}</button>`).join('')}</div>${c}</div>`}
+let saved=localStorage.getItem('nexusEstudiantes');if(saved){try{estudiantes=JSON.parse(saved);recAll()}catch(e){}}home();
+</script>
+
+
+<script id="backbtn-helper">
+function botonVolverIntegrado(){
+    return `<div class="seccion-volver">
+        <button class="btn-volver" onclick="volverPaginaAnterior()">← Volver</button>
+    </div>`;
+}
+function volverPaginaAnterior(){
+    if (window.history.length > 1) {
+        history.back();
+    } else if (typeof home === "function") {
+        home();
+    }
+}
+</script>
+
+
+<script id="particles-script">
+(function(){
+    const canvas = document.getElementById("nexus-particles");
+    if(!canvas) return;
+
+    const ctx = canvas.getContext("2d");
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if(reduceMotion) return;
+
+    let width = 0;
+    let height = 0;
+    let dpr = 1;
+    let particles = [];
+    let animationId = null;
+
+    function particleCount(){
+        const area = Math.max(1, width * height);
+        const base = Math.floor(area / 16500);
+        return Math.max(45, Math.min(125, base));
+    }
+
+    function createParticle(){
+        const speed = 0.12 + Math.random() * 0.32;
+        const angle = Math.random() * Math.PI * 2;
+
+        return {
+            x: Math.random() * width,
+            y: Math.random() * height,
+            r: 0.7 + Math.random() * 1.8,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            alpha: 0.30 + Math.random() * 0.60
+        };
+    }
+
+    function rebuildParticles(){
+        particles = Array.from({length: particleCount()}, createParticle);
+    }
+
+    function resizeCanvas(){
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        canvas.style.width = width + "px";
+        canvas.style.height = height + "px";
+
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        rebuildParticles();
+    }
+
+    function drawParticles(){
+        ctx.clearRect(0, 0, width, height);
+
+        for(let i = 0; i < particles.length; i++){
+            const p = particles[i];
+
+            p.x += p.vx;
+            p.y += p.vy;
+
+            if(p.x < -10) p.x = width + 10;
+            if(p.x > width + 10) p.x = -10;
+            if(p.y < -10) p.y = height + 10;
+            if(p.y > height + 10) p.y = -10;
+
+            const glow = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 4);
+            glow.addColorStop(0, `rgba(75, 210, 255, ${p.alpha})`);
+            glow.addColorStop(1, "rgba(75, 210, 255, 0)");
+
+            ctx.beginPath();
+            ctx.fillStyle = glow;
+            ctx.arc(p.x, p.y, p.r * 4, 0, Math.PI * 2);
+            ctx.fill();
+        }
+
+        const maxDistance = 125;
+
+        for(let i = 0; i < particles.length; i++){
+            for(let j = i + 1; j < particles.length; j++){
+                const a = particles[i];
+                const b = particles[j];
+                const dx = a.x - b.x;
+                const dy = a.y - b.y;
+                const distance = Math.sqrt(dx * dx + dy * dy);
+
+                if(distance < maxDistance){
+                    const opacity = (1 - distance / maxDistance) * 0.13;
+                    ctx.beginPath();
+                    ctx.strokeStyle = `rgba(46, 174, 255, ${opacity})`;
+                    ctx.lineWidth = 0.7;
+                    ctx.moveTo(a.x, a.y);
+                    ctx.lineTo(b.x, b.y);
+                    ctx.stroke();
+                }
+            }
+        }
+
+        animationId = requestAnimationFrame(drawParticles);
+    }
+
+    let resizeTimer;
+    window.addEventListener("resize", function(){
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(resizeCanvas, 120);
+    });
+
+    document.addEventListener("visibilitychange", function(){
+        if(document.hidden){
+            if(animationId) cancelAnimationFrame(animationId);
+            animationId = null;
+        }else if(!animationId){
+            drawParticles();
+        }
+    });
+
+    resizeCanvas();
+    drawParticles();
+})();
+</script>
+
+</body></html>
